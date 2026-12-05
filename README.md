@@ -50,4 +50,3 @@ Maria Angel Saravia Cardenas
 
 Sharon Tatiana Quispe Quispe
 
-Valeria Josefina VillaMares Camargo
